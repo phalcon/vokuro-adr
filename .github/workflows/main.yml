@@ -77,9 +77,7 @@ jobs:
           - '8.6'
         variant:
           # v5 = cphalcon C extension; v6 = phalcon/phalcon composer package.
-          # v5 is disabled until a cphalcon 5.x release ships the ADR stack;
-          # the released extension has no ADR classes, so the app cannot run.
-          # - 'v5'
+          - 'v5'
           - 'v6'
     services:
       mysql:
